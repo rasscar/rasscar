@@ -21,6 +21,9 @@
   <a href="https://codeforces.com/profile/MyNameIsKar-Sekar" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" />
   </a>
+  <a href="https://www.chess.com/member/sekarsister" target="_blank">
+    <img src="https://img.shields.io/badge/Chess.com-sekarsister-769656?style=flat-square&logo=chess.com&logoColor=white" alt="Chess.com" />
+  </a>
 </p>
 
 </div>
@@ -76,7 +79,19 @@
     <img src="https://bulatkan.com/stat.php?tipe=codeforces&v=2" alt="Codeforces Stats" width="450" />
   </a>
 </div>
+
 <br>
+
+### ♟️ Statistik Catur (Chess.com)
+
+<div align="center">
+  <a href="https://www.chess.com/member/sekarsister" target="_blank">
+    <img src="https://bulatkan.com/stat.php?tipe=chesscom&user=sekarsister&name=I+Gede+Satria+Adi+Pratama&v=2" alt="Chess.com Stats" width="450" />
+  </a>
+</div>
+
+<br>
+
 <div align="center">
   <i>"Keep it simple, keep it explicit."</i>
 </div>
