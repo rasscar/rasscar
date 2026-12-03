@@ -76,7 +76,7 @@
 
 <div align="center">
   <a href="https://codeforces.com/profile/MyNameIsKar-Sekar">
-    <img src="https://bulatkan.com//statstat.php?tipe=codeforces&v=2" alt="Codeforces Stats" width="450" />
+    <img src="https://bulatkan.com/stat/stat.php?tipe=codeforces&v=2" alt="Codeforces Stats" width="450" />
   </a>
 </div>
 
